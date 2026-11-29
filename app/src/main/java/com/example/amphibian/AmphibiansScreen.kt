@@ -20,7 +20,7 @@ fun AmphibiansApp(modifier: Modifier = Modifier) {
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("Amphibians") }
+                title = { Text("Amphibians :3") }
             )
         }
     ) { innerPadding ->
